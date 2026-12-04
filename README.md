@@ -1,9 +1,19 @@
 # Stembox License Patch Toolkit
 
+[![GitHub stars](https://img.shields.io/github/stars/esanle/stembox-patch-toolkit?style=social)](https://github.com/esanle/stembox-patch-toolkit)
+
 Applies 5 patches to the Stembox main binary (arm64 Mach-O) to bypass trial/license gating and run the app with full functionality.
 The current scripts target **Stembox 2.0.0**.
 
 > **See [`patch.md`](patch.md) for technical details** (rationale, offsets, signing pitfalls, upgrade guide, verification checklist).
+
+## Download
+
+Prebuilt macOS disk images are published on the [Releases page](https://github.com/esanle/stembox-patch-toolkit/releases).
+
+- [Open Stembox v0.1.0 — arm64 DMG](https://github.com/esanle/stembox-patch-toolkit/releases/tag/v0.1.0) — preview build of the clean-room reimplementation (the project's own open-source app, MIT). Mount the image and read `README.txt` inside for Python dependencies and run instructions.
+
+The patch toolkit itself is distributed as source only: clone with `--recurse-submodules` and follow [§5 Usage](#5-usage).
 
 ## 0. Directory Layout
 
